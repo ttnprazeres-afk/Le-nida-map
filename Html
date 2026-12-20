@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#102b35">
+  <title>LEÔNIDA MAP</title>
+  <style>
+    *{box-sizing:border-box} body{margin:0;background:#101820;color:#f5f5f0;font-family:Arial, sans-serif}
+    header{padding:22px 16px;text-align:center;background:linear-gradient(120deg,#123744,#19716d,#c18b52)}
+    .tag{font-size:11px;letter-spacing:4px;margin:0 0 7px} h1{font-size:clamp(30px,7vw,48px);letter-spacing:3px;margin:0}
+    header p:last-child{margin:8px 0 0;color:#e9f0e9}
+    main{max-width:1200px;margin:auto;padding:14px}
+    .bar{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;margin:0 0 12px;color:#c5d4d4;font-size:13px}
+    a{color:#f0c27c} .map{overflow:hidden;border:1px solid #ffffff30;border-radius:13px;background:#1c2a30}
+    iframe{display:block;width:100%;height:78vh;min-height:520px;border:0}
+    footer{text-align:center;color:#aebcbe;font-size:12px;line-height:1.6;padding:15px 8px 25px}
+    @media(max-width:600px){main{padding:9px}iframe{height:75vh;min-height:500px}}
+  </style>
+</head>
+<body>
+<header>
+  <p class="tag">MAPA INTERATIVO • GTA VI</p>
+  <h1>LEÔNIDA MAP</h1>
+  <p>Explore Leonida e Vice City</p>
+</header>
+<main>
+  <div class="bar">
+    <span>Mapa interativo incorporado</span>
+    <a href="https://vice-map.com/map" target="_blank" rel="noopener">Abrir mapa em tela cheia ↗</a>
+  </div>
+  <div class="map">
+    <iframe src="https://vice-map.com/embed/map" title="Mapa interativo de GTA VI" loading="lazy" allowfullscreen></iframe>
+  </div>
+  <footer>
+    Mapa fornecido pelo <a href="https://vice-map.com/" target="_blank" rel="noopener">Vice Map</a>.
+    Os créditos do fornecedor são mantidos. LEÔNIDA MAP é um projeto de fã independente,
+    sem afiliação com Rockstar Games ou Take-Two Interactive.
+  </footer>
+</main>
+</body>
+</html>
